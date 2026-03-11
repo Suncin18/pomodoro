@@ -1,4 +1,5 @@
 interface Props {
+    seconds: number;
     timer: string;
     startText: string;
     showReset: boolean;
@@ -6,14 +7,15 @@ interface Props {
     handleReset: () => void;
 };
 
-export const CustomTimer = ({timer, startText, showReset, handleTimer, handleReset}: Props) => {
+export const CustomTimer = ({seconds, timer, startText, showReset, handleTimer, handleReset}: Props) => {
+    const circle = seconds * -12.56;
     return (
          <div className="timer-container">
             <div className="timer-circle">
                 <svg width="260" height="260" viewBox="0 0 260 260">
                     <circle className="track" cx="130" cy="130" r="120"/>
                     <circle className="progress" cx="130" cy="130" r="120" 
-                            style={{strokeDashoffset: 741}} />
+                            style={{strokeDashoffset: circle}} />
                 </svg>
                 <span className="time-display">{timer}</span>
             </div>

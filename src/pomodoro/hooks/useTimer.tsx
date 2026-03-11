@@ -86,6 +86,7 @@ export const useTimer = () => {
     };
 
     return {
+        seconds,
         timer,
         startText,
         showReset,

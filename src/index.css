@@ -66,13 +66,13 @@ h1 {
 
 .track {
   fill: none;
-  stroke: rgba(255, 255, 255, 0.15);
+  stroke: rgba(255, 255, 255, 0.85);
   stroke-width: 6;
 }
 
 .progress {
   fill: none;
-  stroke: rgba(255, 255, 255, 0.85);
+  stroke: rgba(18, 1, 1, 0.45);
   stroke-width: 6;
   stroke-linecap: round;
  
